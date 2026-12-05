@@ -125,7 +125,7 @@ Blogs, expat portals, and real estate agencies can embed a live Global Property 
 
 ```html
 <div id="gpr-widget" data-budget="250000" data-theme="dark"></div>
-<script src="https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/global-property-radar@main/widget/gpr-embed.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/zoftechnology/global-property-radar@main/widget/gpr-embed.js" defer></script>
 ```
 
 ---
