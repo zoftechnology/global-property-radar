@@ -1,0 +1,30 @@
+name: Weekly Global Property Radar Snapshot Sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Every Monday at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest public JSON rankings
+        run: |
+          mkdir -p data/snapshots
+          curl -fsSL "https://www.godubai.estate/reports/global-highest-net-yields/?format=json" -o data/snapshots/highest-net-yields.json || echo "Endpoint unavailable, keeping existing snapshot"
+          curl -fsSL "https://www.godubai.estate/reports/global-retire-abroad-under-150k/?format=json" -o data/snapshots/retire-under-150k.json || echo "Endpoint unavailable, keeping existing snapshot"
+
+      - name: Commit updated snapshots if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots/
+          git diff --staged --quiet || git commit -m "chore(data): weekly Global Property Radar snapshot sync"
+          git push
