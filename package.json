@@ -1,0 +1,21 @@
+{
+  "name": "global-property-radar-sdk",
+  "version": "1.0.0",
+  "description": "Open-source ROI, 5-year wealth compounding, off-plan ROE, and delay cost formulas for Global Property Radar (godubai.estate).",
+  "type": "module",
+  "main": "formulas/roi-engine.js",
+  "scripts": {
+    "demo": "node -e \"import('./formulas/roi-engine.js').then(m => console.log(m.simulateFiveYearWealth({capital:480000, netYieldPct:4.4, annualGrowthPct:6.8})))\""
+  },
+  "homepage": "https://www.godubai.estate/global-roi-calculator/",
+  "keywords": [
+    "real-estate",
+    "roi-calculator",
+    "proptech",
+    "golden-visa",
+    "airbnb",
+    "rental-yield"
+  ],
+  "author": "Global Property Radar (GoDubai.Estate)",
+  "license": "MIT"
+}

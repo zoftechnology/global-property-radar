@@ -1,0 +1,118 @@
+openapi: 3.1.0
+info:
+  title: Global Property Radar Public Reports & Intelligence API
+  version: "21.0.0"
+  description: >
+    OpenAPI specification for querying Global Property Radar market intelligence reports
+    across 62 countries and 2,265+ districts on godubai.estate.
+  contact:
+    name: Global Property Radar
+    url: https://www.godubai.estate/global-roi-calculator/
+servers:
+  - url: https://www.godubai.estate
+    description: Production Global Property Radar Terminal
+paths:
+  /reports/global-highest-net-yields/:
+    get:
+      operationId: getHighestNetYields
+      summary: Get top global real estate districts ranked by net rental yield
+      parameters:
+        - name: format
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [json]
+            default: json
+      responses:
+        "200":
+          description: Ranked list of top net-yield real estate markets
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RankingReport"
+  /reports/global-retire-abroad-under-150k/:
+    get:
+      operationId: getRetireAbroadUnder150k
+      summary: Get best places to retire abroad and buy freehold property under $150,000 USD
+      parameters:
+        - name: format
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [json]
+            default: json
+      responses:
+        "200":
+          description: Affordable retirement & freehold property markets under $150K
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RankingReport"
+  /reports/global-zero-tax-havens/:
+    get:
+      operationId: getZeroTaxPropertyHavens
+      summary: Get countries with 0% property tax, rental tax, or capital gains tax
+      parameters:
+        - name: format
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [json]
+            default: json
+      responses:
+        "200":
+          description: Tax-advantaged global real estate jurisdictions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RankingReport"
+components:
+  schemas:
+    DistrictMetric:
+      type: object
+      properties:
+        name:
+          type: string
+          example: "Downtown Dubai"
+        country:
+          type: string
+          example: "United Arab Emirates"
+        gross_yield:
+          type: number
+          example: 5.6
+        airbnb:
+          type: number
+          example: 7.4
+        net_yield:
+          type: number
+          example: 4.4
+        growth:
+          type: number
+          example: 6.8
+        price_sqm:
+          type: number
+          example: 6850
+        min_inv:
+          type: number
+          example: 320000
+        golden_visa:
+          type: boolean
+          example: true
+    RankingReport:
+      type: object
+      properties:
+        report_title:
+          type: string
+        updated_at:
+          type: string
+          format: date-time
+        source_url:
+          type: string
+          format: uri
+        rankings:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistrictMetric"

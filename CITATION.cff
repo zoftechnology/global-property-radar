@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Global Property Radar datasets, formulas, or methodology, please cite this work."
+title: "Global Property Radar: Cross-Border Real Estate ROI, Tax & Golden Visa Engine"
+version: "21.0.0"
+date-released: "2026-12-05"
+url: "https://www.godubai.estate/global-roi-calculator/"
+authors:
+  - name: "Global Property Radar Research Desk"
+    website: "https://www.godubai.estate/global-roi-calculator/"
+keywords:
+  - real-estate
+  - rental-yield
+  - proptech
+  - golden-visa
+  - airbnb-roi
+  - cross-border-investment
+  - property-tax
+license: MIT

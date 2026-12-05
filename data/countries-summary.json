@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "source": "Global Property Radar (GoDubai.Estate)",
+    "live_terminal": "https://www.godubai.estate/global-roi-calculator/",
+    "license": "CC-BY-4.0",
+    "coverage": {
+      "total_countries": 62,
+      "total_districts": 2265
+    },
+    "snapshot_type": "representative-sample"
+  },
+  "countries": [
+    {
+      "iso": "AE",
+      "country": "United Arab Emirates",
+      "region": "GCC",
+      "avg_net_roi_pct": 6.4,
+      "cgt_pct": 0.0,
+      "rental_tax_pct": 0.0,
+      "golden_visa": true,
+      "min_entry_usd": 75000
+    },
+    {
+      "iso": "SA",
+      "country": "Saudi Arabia",
+      "region": "GCC",
+      "avg_net_roi_pct": 6.8,
+      "cgt_pct": 0.0,
+      "rental_tax_pct": 0.0,
+      "golden_visa": true,
+      "min_entry_usd": 150000
+    },
+    {
+      "iso": "OM",
+      "country": "Oman",
+      "region": "GCC",
+      "avg_net_roi_pct": 6.3,
+      "cgt_pct": 0.0,
+      "rental_tax_pct": 0.0,
+      "golden_visa": true,
+      "min_entry_usd": 85000
+    },
+    {
+      "iso": "GE",
+      "country": "Georgia",
+      "region": "Eurasia",
+      "avg_net_roi_pct": 6.9,
+      "cgt_pct": 5.0,
+      "rental_tax_pct": 5.0,
+      "golden_visa": true,
+      "min_entry_usd": 48000
+    },
+    {
+      "iso": "TR",
+      "country": "Turkey",
+      "region": "Eurasia",
+      "avg_net_roi_pct": 5.8,
+      "cgt_pct": 0.0,
+      "rental_tax_pct": 15.0,
+      "golden_visa": true,
+      "min_entry_usd": 85000
+    },
+    {
+      "iso": "DO",
+      "country": "Dominican Republic",
+      "region": "Americas",
+      "avg_net_roi_pct": 6.1,
+      "cgt_pct": 27.0,
+      "rental_tax_pct": 27.0,
+      "golden_visa": true,
+      "min_entry_usd": 105000
+    },
+    {
+      "iso": "ME",
+      "country": "Montenegro",
+      "region": "Europe",
+      "avg_net_roi_pct": 5.4,
+      "cgt_pct": 15.0,
+      "rental_tax_pct": 15.0,
+      "golden_visa": false,
+      "min_entry_usd": 115000
+    },
+    {
+      "iso": "CZ",
+      "country": "Czech Republic",
+      "region": "Europe",
+      "avg_net_roi_pct": 4.9,
+      "cgt_pct": 15.0,
+      "rental_tax_pct": 15.0,
+      "golden_visa": false,
+      "min_entry_usd": 95000
+    },
+    {
+      "iso": "ES",
+      "country": "Spain",
+      "region": "Europe",
+      "avg_net_roi_pct": 4.6,
+      "cgt_pct": 19.0,
+      "rental_tax_pct": 19.0,
+      "golden_visa": false,
+      "min_entry_usd": 145000
+    },
+    {
+      "iso": "TH",
+      "country": "Thailand",
+      "region": "Asia-Pacific",
+      "avg_net_roi_pct": 5.9,
+      "cgt_pct": 0.0,
+      "rental_tax_pct": 15.0,
+      "golden_visa": true,
+      "min_entry_usd": 90000
+    }
+  ]
+}
